@@ -488,3 +488,7 @@ Lütfen katkı yapmadan önce [KATKIDA_BULUN.md](./KATKIDA_BULUN.md) dosyasında
 > *"Kim bizim yolumuza sevgiyle girer ve istikamet üzere olursa, Allah’ın izniyle hem dünyada hem ahirette saadet bulur."*
 
 **Lisans:** Bu projedeki derlemeler açık kaynaklıdır ([MIT](./LICENSE)). Ancak amaç, ticari veya nefsani gayeler değil; bilginin ihlasla, edeple ve doğru bir şekilde, bozulmadan nesilden nesile aktarılmasıdır.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
