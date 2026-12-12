@@ -489,10 +489,12 @@ Lütfen katkı yapmadan önce [KATKIDA_BULUN.md](./KATKIDA_BULUN.md) dosyasında
 
 **Lisans:** Bu projedeki derlemeler açık kaynaklıdır ([MIT](./LICENSE)). Ancak amaç, ticari veya nefsani gayeler değil; bilginin ihlasla, edeple ve doğru bir şekilde, bozulmadan nesilden nesile aktarılmasıdır.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
